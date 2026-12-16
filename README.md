@@ -1,3 +1,5 @@
+[![After Hours — Enzo Pizzoferrato](./after-hours.jpg)](https://enzopizzoferrato.com/)
+
 # Enzo Pizzoferrato
 
 I work on AI strategy and the semantic layer at Ford Motor Company. I studied applied math at Cornell.
